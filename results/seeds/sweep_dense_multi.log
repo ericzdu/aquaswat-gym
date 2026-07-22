@@ -1,0 +1,210 @@
+########## SCENARIO default ##########
+default / reward=dense / seeds=[0, 1, 2, 3, 4] / 120000 steps
+baseline tuned SMT-4: 141 mm, $1590 (from results/default.json)
+  seed 0:
+    seed 0 @  30000 steps:  150.0 mm  yield 13.39  profit $1584
+    seed 0 @  60000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 0 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 0 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 1:
+    seed 1 @  30000 steps:  253.1 mm  yield 13.43  profit $1491
+    seed 1 @  60000 steps:   18.8 mm  yield 10.86  profit $1061
+    seed 1 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 1 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 2:
+    seed 2 @  30000 steps:  153.1 mm  yield 13.37  profit $1576
+    seed 2 @  60000 steps:   65.6 mm  yield 12.38  profit $1408
+    seed 2 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 2 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 3:
+    seed 3 @  30000 steps:  100.0 mm  yield 11.42  profit $1126
+    seed 3 @  60000 steps:    3.1 mm  yield 10.18  profit $900
+    seed 3 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 3 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 4:
+    seed 4 @  30000 steps:   75.0 mm  yield 11.26  profit $1108
+    seed 4 @  60000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 4 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 4 @ 120000 steps:    3.1 mm  yield 10.15  profit $894
+
+=== default_dense: final-step distribution over 5 seeds ===
+ seed  season_mm  yield  profit    gap
+    0        0.0   10.0   866.3 -723.2
+    1        0.0   10.0   866.3 -723.2
+    2        0.0   10.0   866.3 -723.2
+    3        0.0   10.0   866.3 -723.2
+    4        3.1   10.2   894.4 -695.1
+
+season_mm : mean 0.6  std 1.4  range [0, 3]   (SMT optimum 141)
+gap vs SMT: mean -717.6  std 12.6  range [-723, -695]
+seeds beating SMT (gap>0): 0/5
+
+wrote results/seeds/default_dense_final.csv and _curve.csv
+########## SCENARIO severe_cap ##########
+severe_cap / reward=dense / seeds=[0, 1, 2, 3, 4] / 120000 steps
+baseline tuned SMT-4: 100 mm, $1538 (from results/severe_cap.json)
+  seed 0:
+    seed 0 @  30000 steps:  100.0 mm  yield 12.99  profit $1531
+    seed 0 @  60000 steps:  100.0 mm  yield 13.01  profit $1537
+    seed 0 @  90000 steps:  100.0 mm  yield 11.22  profit $1074
+    seed 0 @ 120000 steps:  100.0 mm  yield 11.22  profit $1074
+  seed 1:
+    seed 1 @  30000 steps:  100.0 mm  yield 12.97  profit $1525
+    seed 1 @  60000 steps:  100.0 mm  yield 12.97  profit $1525
+    seed 1 @  90000 steps:  100.0 mm  yield 12.97  profit $1525
+    seed 1 @ 120000 steps:  100.0 mm  yield 12.97  profit $1525
+  seed 2:
+    seed 2 @  30000 steps:  100.0 mm  yield 13.01  profit $1535
+    seed 2 @  60000 steps:  100.0 mm  yield 12.99  profit $1530
+    seed 2 @  90000 steps:  100.0 mm  yield 13.00  profit $1534
+    seed 2 @ 120000 steps:  100.0 mm  yield 12.96  profit $1525
+  seed 3:
+    seed 3 @  30000 steps:  100.0 mm  yield 13.00  profit $1534
+    seed 3 @  60000 steps:  100.0 mm  yield 13.00  profit $1533
+    seed 3 @  90000 steps:  100.0 mm  yield 13.02  profit $1539
+    seed 3 @ 120000 steps:  100.0 mm  yield 12.95  profit $1522
+  seed 4:
+    seed 4 @  30000 steps:  100.0 mm  yield 12.97  profit $1527
+    seed 4 @  60000 steps:  100.0 mm  yield 12.97  profit $1527
+    seed 4 @  90000 steps:  100.0 mm  yield 13.03  profit $1542
+    seed 4 @ 120000 steps:  100.0 mm  yield 12.99  profit $1531
+
+=== severe_cap_dense: final-step distribution over 5 seeds ===
+ seed  season_mm  yield  profit    gap
+    0      100.0   11.2  1074.0 -464.1
+    1      100.0   13.0  1525.3  -12.8
+    2      100.0   13.0  1524.7  -13.4
+    3      100.0   13.0  1522.1  -16.0
+    4      100.0   13.0  1530.9   -7.2
+
+season_mm : mean 100.0  std 0.0  range [100, 100]   (SMT optimum 100)
+gap vs SMT: mean -102.7  std 202.1  range [-464, -7]
+seeds beating SMT (gap>0): 0/5
+
+wrote results/seeds/severe_cap_dense_final.csv and _curve.csv
+########## SCENARIO moderate_cap ##########
+moderate_cap / reward=dense / seeds=[0, 1, 2, 3, 4] / 120000 steps
+baseline tuned SMT-4: 144 mm, $1590 (from results/moderate_cap.json)
+  seed 0:
+    seed 0 @  30000 steps:  243.8 mm  yield 13.38  profit $1488
+    seed 0 @  60000 steps:  262.5 mm  yield 13.37  profit $1466
+    seed 0 @  90000 steps:  187.5 mm  yield 13.39  profit $1548
+    seed 0 @ 120000 steps:  128.1 mm  yield 13.04  profit $1516
+  seed 1:
+    seed 1 @  30000 steps:  300.0 mm  yield 13.39  profit $1435
+    seed 1 @  60000 steps:  296.9 mm  yield 13.38  profit $1435
+    seed 1 @  90000 steps:  296.9 mm  yield 13.39  profit $1438
+    seed 1 @ 120000 steps:  278.1 mm  yield 13.40  profit $1458
+  seed 2:
+    seed 2 @  30000 steps:  284.4 mm  yield 13.38  profit $1447
+    seed 2 @  60000 steps:  296.9 mm  yield 13.37  profit $1432
+    seed 2 @  90000 steps:  281.2 mm  yield 13.37  profit $1449
+    seed 2 @ 120000 steps:  300.0 mm  yield 13.37  profit $1430
+  seed 3:
+    seed 3 @  30000 steps:  290.6 mm  yield 13.44  profit $1456
+    seed 3 @  60000 steps:  300.0 mm  yield 13.38  profit $1432
+    seed 3 @  90000 steps:  300.0 mm  yield 13.43  profit $1445
+    seed 3 @ 120000 steps:  300.0 mm  yield 13.43  profit $1444
+  seed 4:
+    seed 4 @  30000 steps:  268.8 mm  yield 13.42  profit $1474
+    seed 4 @  60000 steps:  225.0 mm  yield 13.42  profit $1518
+    seed 4 @  90000 steps:  278.1 mm  yield 13.40  profit $1458
+    seed 4 @ 120000 steps:  293.8 mm  yield 13.39  profit $1441
+
+=== moderate_cap_dense: final-step distribution over 5 seeds ===
+ seed  season_mm  yield  profit    gap
+    0      128.1   13.0  1515.7  -74.6
+    1      278.1   13.4  1458.0 -132.3
+    2      300.0   13.4  1430.3 -160.0
+    3      300.0   13.4  1444.4 -145.9
+    4      293.8   13.4  1441.1 -149.2
+
+season_mm : mean 260.0  std 74.3  range [128, 300]   (SMT optimum 144)
+gap vs SMT: mean -132.4  std 33.8  range [-160, -75]
+seeds beating SMT (gap>0): 0/5
+
+wrote results/seeds/moderate_cap_dense_final.csv and _curve.csv
+########## SCENARIO dear_water ##########
+dear_water / reward=dense / seeds=[0, 1, 2, 3, 4] / 120000 steps
+baseline tuned SMT-4: 122 mm, $1461 (from results/grid/dear_water.json)
+  seed 0:
+    seed 0 @  30000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 0 @  60000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 0 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 0 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 1:
+    seed 1 @  30000 steps:   43.8 mm  yield 11.06  profit $1046
+    seed 1 @  60000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 1 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 1 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 2:
+    seed 2 @  30000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 2 @  60000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 2 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 2 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 3:
+    seed 3 @  30000 steps:    3.1 mm  yield 10.18  profit $897
+    seed 3 @  60000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 3 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 3 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+  seed 4:
+    seed 4 @  30000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 4 @  60000 steps:    3.1 mm  yield 10.15  profit $891
+    seed 4 @  90000 steps:    0.0 mm  yield 10.03  profit $866
+    seed 4 @ 120000 steps:    0.0 mm  yield 10.03  profit $866
+
+=== dear_water_dense: final-step distribution over 5 seeds ===
+ seed  season_mm  yield  profit    gap
+    0        0.0   10.0   866.3 -594.5
+    1        0.0   10.0   866.3 -594.5
+    2        0.0   10.0   866.3 -594.5
+    3        0.0   10.0   866.3 -594.5
+    4        0.0   10.0   866.3 -594.5
+
+season_mm : mean 0.0  std 0.0  range [0, 0]   (SMT optimum 122)
+gap vs SMT: mean -594.5  std 0.0  range [-594, -594]
+seeds beating SMT (gap>0): 0/5
+
+wrote results/seeds/dear_water_dense_final.csv and _curve.csv
+########## SCENARIO capped_dear ##########
+capped_dear / reward=dense / seeds=[0, 1, 2, 3, 4] / 120000 steps
+baseline tuned SMT-4: 122 mm, $1460 (from results/grid/capped_dear.json)
+  seed 0:
+    seed 0 @  30000 steps:  200.0 mm  yield 13.37  profit $1329
+    seed 0 @  60000 steps:  200.0 mm  yield 13.36  profit $1326
+    seed 0 @  90000 steps:  200.0 mm  yield 13.38  profit $1332
+    seed 0 @ 120000 steps:  190.6 mm  yield 13.39  profit $1354
+  seed 1:
+    seed 1 @  30000 steps:  200.0 mm  yield 13.38  profit $1332
+    seed 1 @  60000 steps:  200.0 mm  yield 13.38  profit $1333
+    seed 1 @  90000 steps:  200.0 mm  yield 13.39  profit $1335
+    seed 1 @ 120000 steps:  190.6 mm  yield 13.42  profit $1360
+  seed 2:
+    seed 2 @  30000 steps:  200.0 mm  yield 13.38  profit $1332
+    seed 2 @  60000 steps:  200.0 mm  yield 13.37  profit $1329
+    seed 2 @  90000 steps:  200.0 mm  yield 13.37  profit $1330
+    seed 2 @ 120000 steps:  200.0 mm  yield 13.36  profit $1327
+  seed 3:
+    seed 3 @  30000 steps:  200.0 mm  yield 13.43  profit $1344
+    seed 3 @  60000 steps:  200.0 mm  yield 13.33  profit $1320
+    seed 3 @  90000 steps:  200.0 mm  yield 13.43  profit $1345
+    seed 3 @ 120000 steps:  200.0 mm  yield 13.39  profit $1336
+  seed 4:
+    seed 4 @  30000 steps:  200.0 mm  yield 13.43  profit $1345
+    seed 4 @  60000 steps:  196.9 mm  yield 13.42  profit $1348
+    seed 4 @  90000 steps:  200.0 mm  yield 13.39  profit $1335
+    seed 4 @ 120000 steps:  200.0 mm  yield 13.37  profit $1330
+
+=== capped_dear_dense: final-step distribution over 5 seeds ===
+ seed  season_mm  yield  profit    gap
+    0      190.6   13.4  1353.7 -106.8
+    1      190.6   13.4  1360.2 -100.3
+    2      200.0   13.4  1327.1 -133.4
+    3      200.0   13.4  1335.8 -124.7
+    4      200.0   13.4  1330.4 -130.1
+
+season_mm : mean 196.2  std 5.1  range [191, 200]   (SMT optimum 122)
+gap vs SMT: mean -119.1  std 14.7  range [-133, -100]
+seeds beating SMT (gap>0): 0/5
+
+wrote results/seeds/capped_dear_dense_final.csv and _curve.csv

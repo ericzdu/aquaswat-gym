@@ -1,0 +1,41 @@
+default / reward=dense / seeds=[0, 1, 2, 3, 4] / 40000 steps
+baseline tuned SMT-4: 141 mm, $1590 (from results/default.json)
+  seed 0:
+    seed 0 @  10000 steps:  225.0 mm  yield 13.38  profit $1507
+    seed 0 @  20000 steps:  175.0 mm  yield 13.40  profit $1562
+    seed 0 @  30000 steps:  168.8 mm  yield 13.41  profit $1571
+    seed 0 @  40000 steps:  112.5 mm  yield 13.18  profit $1567
+  seed 1:
+    seed 1 @  10000 steps:  290.6 mm  yield 13.42  profit $1452
+    seed 1 @  20000 steps:  268.8 mm  yield 13.31  profit $1445
+    seed 1 @  30000 steps:  243.8 mm  yield 13.42  profit $1500
+    seed 1 @  40000 steps:  156.2 mm  yield 13.39  profit $1578
+  seed 2:
+    seed 2 @  10000 steps:  246.9 mm  yield 13.37  profit $1483
+    seed 2 @  20000 steps:  228.1 mm  yield 13.39  profit $1508
+    seed 2 @  30000 steps:  162.5 mm  yield 13.40  profit $1574
+    seed 2 @  40000 steps:  165.6 mm  yield 13.36  profit $1562
+  seed 3:
+    seed 3 @  10000 steps:  203.1 mm  yield 13.43  profit $1541
+    seed 3 @  20000 steps:  137.5 mm  yield 12.26  profit $1304
+    seed 3 @  30000 steps:  125.0 mm  yield 11.99  profit $1247
+    seed 3 @  40000 steps:   53.1 mm  yield 11.18  profit $1111
+  seed 4:
+    seed 4 @  10000 steps:  215.6 mm  yield 13.39  profit $1519
+    seed 4 @  20000 steps:  190.6 mm  yield 13.38  profit $1542
+    seed 4 @  30000 steps:   78.1 mm  yield 11.30  profit $1115
+    seed 4 @  40000 steps:   68.8 mm  yield 11.24  profit $1110
+
+=== default_dense: final-step distribution over 5 seeds ===
+ seed  season_mm  yield  profit    gap
+    0      112.5   13.2  1567.3  -22.2
+    1      156.2   13.4  1578.3  -11.2
+    2      165.6   13.4  1561.8  -27.7
+    3       53.1   11.2  1111.3 -478.2
+    4       68.8   11.2  1109.9 -479.6
+
+season_mm : mean 111.2  std 50.4  range [53, 166]   (SMT optimum 141)
+gap vs SMT: mean -203.8  std 251.2  range [-480, -11]
+seeds beating SMT (gap>0): 0/5
+
+wrote results/seeds/default_dense_final.csv and _curve.csv

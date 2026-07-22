@@ -1,0 +1,59 @@
+{
+  "scenario": "default",
+  "reward": "sparse",
+  "site": "kimberly",
+  "soil": "Portneuf",
+  "crop_price": 258.6,
+  "irr_cost": 1.0,
+  "max_irr_season": 10000.0,
+  "include_rain": true,
+  "optimized_smt_thresholds": [
+    44.1,
+    56.7,
+    37.0,
+    18.9
+  ],
+  "summary": [
+    {
+      "policy": "rainfed",
+      "n_years": 8,
+      "profit_mean": 866.3,
+      "profit_std": 324.8,
+      "season_mm_mean": 0.0,
+      "yield_mean": 10.03
+    },
+    {
+      "policy": "mad",
+      "n_years": 8,
+      "profit_mean": 1455.9,
+      "profit_std": 67.2,
+      "season_mm_mean": 278.1,
+      "yield_mean": 13.39
+    },
+    {
+      "policy": "fixed_interval",
+      "n_years": 8,
+      "profit_mean": 1088.1,
+      "profit_std": 78.1,
+      "season_mm_mean": 646.1,
+      "yield_mean": 13.39
+    },
+    {
+      "policy": "optimized_smt",
+      "n_years": 8,
+      "profit_mean": 1589.5,
+      "profit_std": 64.6,
+      "season_mm_mean": 140.6,
+      "yield_mean": 13.37
+    },
+    {
+      "policy": "ppo",
+      "n_years": 8,
+      "profit_mean": 1416.1,
+      "profit_std": 75.6,
+      "season_mm_mean": 75.0,
+      "yield_mean": 12.45
+    }
+  ],
+  "ppo_minus_optsmt_profit": -173.4
+}

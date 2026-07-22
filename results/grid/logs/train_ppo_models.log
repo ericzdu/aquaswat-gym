@@ -1,0 +1,27 @@
+training PPO (40000 steps, seed 0) for: default, capped, zero_rain, severe_cap, moderate_cap, cheap_water, dear_water, capped_dear
+
+=== default -> results/models/default_ppo.zip ===
+  saved results/models/default_ppo.zip
+
+=== capped -> results/models/capped_ppo.zip ===
+  saved results/models/capped_ppo.zip
+
+=== zero_rain -> results/models/zero_rain_ppo.zip ===
+  saved results/models/zero_rain_ppo.zip
+
+=== severe_cap -> results/models/severe_cap_ppo.zip ===
+  saved results/models/severe_cap_ppo.zip
+
+=== moderate_cap -> results/models/moderate_cap_ppo.zip ===
+  saved results/models/moderate_cap_ppo.zip
+
+=== cheap_water -> results/models/cheap_water_ppo.zip ===
+  saved results/models/cheap_water_ppo.zip
+
+=== dear_water -> results/models/dear_water_ppo.zip ===
+  saved results/models/dear_water_ppo.zip
+
+=== capped_dear -> results/models/capped_dear_ppo.zip ===
+  saved results/models/capped_dear_ppo.zip
+
+done: 8 model(s) in results/models/

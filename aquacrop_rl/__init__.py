@@ -7,6 +7,9 @@ Public surface:
     rewarders          — model output -> scalar reward (profit / water productivity / ...).
     constrainers       — optional seasonal water-cap constraint values.
     scenario           — per-reset() weather-year sampler.
-
-Structure/planning stage — see RL_ENVIRONMENT_PLAN.md. Bodies are not implemented yet.
 """
+
+from .configs import EnvConfig, NEBRASKA_MAIZE
+from .env import AquaCropEnv
+
+__all__ = ["AquaCropEnv", "EnvConfig", "NEBRASKA_MAIZE"]

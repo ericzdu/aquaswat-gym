@@ -1,0 +1,13 @@
+scenario=capped  train=26y  eval=11y
+rainfed done: {'policy': 'rainfed', 'n_years': 11, 'profit_mean': 520.2, 'profit_std': 615.4, 'season_mm_mean': 0.0, 'yield_mean': 12.49}
+optimized SMT=[ 8.5 62.2 34.   9.2] (train profit 619): {'policy': 'optimized_smt', 'n_years': 11, 'profit_mean': 718.4, 'profit_std': 126.2, 'season_mm_mean': 45.5, 'yield_mean': 13.84}
+PPO done: {'policy': 'ppo', 'n_years': 11, 'profit_mean': 555.3, 'profit_std': 59.6, 'season_mm_mean': 217.0, 'yield_mean': 13.89}
+
+=== HELD-OUT COMPARISON ( capped ) ===
+       policy  n_years  profit_mean  profit_std  season_mm_mean  yield_mean
+      rainfed       11        520.2       615.4             0.0       12.49
+optimized_smt       11        718.4       126.2            45.5       13.84
+          ppo       11        555.3        59.6           217.0       13.89
+
+PPO - optimizedSMT profit gap: -163.1 $/ha
+written to results/capped.json

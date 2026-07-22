@@ -1,0 +1,86 @@
+Running ALL 8 named scenarios in sequence
+
+=== scenario=default  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1455.9, 'profit_std': 67.2, 'season_mm_mean': 278.1, 'yield_mean': 13.39}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 1088.1, 'profit_std': 78.1, 'season_mm_mean': 646.1, 'yield_mean': 13.39}
+  optimized SMT=[44.1 56.7 37.  18.9] (train profit 1512): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1589.5, 'profit_std': 64.6, 'season_mm_mean': 140.6, 'yield_mean': 13.37}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1416.1, 'profit_std': 75.6, 'season_mm_mean': 75.0, 'yield_mean': 12.45}
+  PPO - optimizedSMT profit gap: -173.4 $/ha
+  written to results_long/default.json
+
+=== scenario=capped  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1534.0, 'profit_std': 65.6, 'season_mm_mean': 200.0, 'yield_mean': 13.39}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 1278.2, 'profit_std': 204.7, 'season_mm_mean': 200.0, 'yield_mean': 12.4}
+  optimized SMT=[33.4 61.4 35.   1.2] (train profit 1512): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1585.8, 'profit_std': 72.6, 'season_mm_mean': 128.1, 'yield_mean': 13.31}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1533.2, 'profit_std': 70.7, 'season_mm_mean': 200.0, 'yield_mean': 13.38}
+  PPO - optimizedSMT profit gap: -52.6 $/ha
+  written to results_long/capped.json
+
+=== scenario=zero_rain  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 554.2, 'profit_std': 398.3, 'season_mm_mean': 0.0, 'yield_mean': 8.83}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1429.8, 'profit_std': 66.2, 'season_mm_mean': 303.1, 'yield_mean': 13.38}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 1049.7, 'profit_std': 72.8, 'season_mm_mean': 684.6, 'yield_mean': 13.39}
+  optimized SMT=[68.  55.5 35.8 12.2] (train profit 1491): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1564.5, 'profit_std': 74.0, 'season_mm_mean': 150.0, 'yield_mean': 13.31}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1266.9, 'profit_std': 93.3, 'season_mm_mean': 62.5, 'yield_mean': 11.82}
+  PPO - optimizedSMT profit gap: -297.6 $/ha
+  written to results_long/zero_rain.json
+
+=== scenario=severe_cap  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1529.0, 'profit_std': 80.2, 'season_mm_mean': 100.0, 'yield_mean': 12.98}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 917.4, 'profit_std': 290.6, 'season_mm_mean': 100.0, 'yield_mean': 10.62}
+  optimized SMT=[50.2 12.4 36.7  0.7] (train profit 1461): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1538.1, 'profit_std': 78.9, 'season_mm_mean': 100.0, 'yield_mean': 13.02}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1531.3, 'profit_std': 80.4, 'season_mm_mean': 100.0, 'yield_mean': 12.99}
+  PPO - optimizedSMT profit gap: -6.8 $/ha
+  written to results_long/severe_cap.json
+
+=== scenario=moderate_cap  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1455.9, 'profit_std': 67.2, 'season_mm_mean': 278.1, 'yield_mean': 13.39}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 1416.0, 'profit_std': 83.6, 'season_mm_mean': 300.0, 'yield_mean': 13.32}
+  optimized SMT=[55.  58.3 37.6 18.8] (train profit 1511): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1590.3, 'profit_std': 66.6, 'season_mm_mean': 143.8, 'yield_mean': 13.39}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1423.9, 'profit_std': 74.1, 'season_mm_mean': 300.0, 'yield_mean': 13.35}
+  PPO - optimizedSMT profit gap: -166.4 $/ha
+  written to results_long/moderate_cap.json
+
+=== scenario=cheap_water  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1595.0, 'profit_std': 64.9, 'season_mm_mean': 278.1, 'yield_mean': 13.39}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 1411.2, 'profit_std': 68.7, 'season_mm_mean': 646.1, 'yield_mean': 13.39}
+  optimized SMT=[ 4.4 26.4 38.2 17.9] (train profit 1579): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1657.9, 'profit_std': 66.8, 'season_mm_mean': 143.8, 'yield_mean': 13.37}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1434.6, 'profit_std': 144.4, 'season_mm_mean': 62.5, 'yield_mean': 12.35}
+  PPO - optimizedSMT profit gap: -223.3 $/ha
+  written to results_long/cheap_water.json
+
+=== scenario=dear_water  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1177.8, 'profit_std': 79.5, 'season_mm_mean': 278.1, 'yield_mean': 13.39}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 442.0, 'profit_std': 113.1, 'season_mm_mean': 646.1, 'yield_mean': 13.39}
+  optimized SMT=[30.8 54.5 33.7  1.4] (train profit 1392): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1460.8, 'profit_std': 75.8, 'season_mm_mean': 121.9, 'yield_mean': 13.27}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1385.5, 'profit_std': 80.3, 'season_mm_mean': 151.7, 'yield_mean': 13.21}
+  PPO - optimizedSMT profit gap: -75.3 $/ha
+  written to results_long/dear_water.json
+
+=== scenario=capped_dear  train=15y  eval=8y  reward=sparse ===
+  rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+  MAD done: {'policy': 'mad', 'n_years': 8, 'profit_mean': 1334.0, 'profit_std': 65.6, 'season_mm_mean': 200.0, 'yield_mean': 13.39}
+  fixed-interval done: {'policy': 'fixed_interval', 'n_years': 8, 'profit_mean': 1078.2, 'profit_std': 204.7, 'season_mm_mean': 200.0, 'yield_mean': 12.4}
+  optimized SMT=[15.6 54.2 33.5 10.6] (train profit 1392): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1460.5, 'profit_std': 75.8, 'season_mm_mean': 121.9, 'yield_mean': 13.27}
+  PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1190.7, 'profit_std': 101.0, 'season_mm_mean': 200.0, 'yield_mean': 12.83}
+  PPO - optimizedSMT profit gap: -269.8 $/ha
+  written to results_long/capped_dear.json
+
+=== SCENARIO GRID SUMMARY ===
+    scenario  rainfed    mad  fixed_int  opt_smt    ppo    gap
+     default    866.3 1455.9     1088.1   1589.5 1416.1 -173.4
+      capped    866.3 1534.0     1278.2   1585.8 1533.2  -52.6
+   zero_rain    554.2 1429.8     1049.7   1564.5 1266.9 -297.6
+  severe_cap    866.3 1529.0      917.4   1538.1 1531.3   -6.8
+moderate_cap    866.3 1455.9     1416.0   1590.3 1423.9 -166.4
+ cheap_water    866.3 1595.0     1411.2   1657.9 1434.6 -223.3
+  dear_water    866.3 1177.8      442.0   1460.8 1385.5  -75.3
+ capped_dear    866.3 1334.0     1078.2   1460.5 1190.7 -269.8
+
+wrote results_long/scenario_grid_summary.csv

@@ -1,0 +1,36 @@
+{
+  "scenario": "default",
+  "optimized_smt_thresholds": [
+    56.8,
+    57.5,
+    34.7,
+    8.5
+  ],
+  "summary": [
+    {
+      "policy": "rainfed",
+      "n_years": 11,
+      "profit_mean": 520.2,
+      "profit_std": 615.4,
+      "season_mm_mean": 0.0,
+      "yield_mean": 12.49
+    },
+    {
+      "policy": "optimized_smt",
+      "n_years": 11,
+      "profit_mean": 726.3,
+      "profit_std": 88.2,
+      "season_mm_mean": 56.8,
+      "yield_mean": 13.95
+    },
+    {
+      "policy": "ppo",
+      "n_years": 11,
+      "profit_mean": 520.2,
+      "profit_std": 615.4,
+      "season_mm_mean": 0.0,
+      "yield_mean": 12.49
+    }
+  ],
+  "ppo_minus_optsmt_profit": -206.1
+}

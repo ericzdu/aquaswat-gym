@@ -1,0 +1,13 @@
+scenario=default  train=26y  eval=11y
+rainfed done: {'policy': 'rainfed', 'n_years': 11, 'profit_mean': 520.2, 'profit_std': 615.4, 'season_mm_mean': 0.0, 'yield_mean': 12.49}
+optimized SMT=[56.8 57.5 34.7  8.5] (train profit 621): {'policy': 'optimized_smt', 'n_years': 11, 'profit_mean': 726.3, 'profit_std': 88.2, 'season_mm_mean': 56.8, 'yield_mean': 13.95}
+PPO done: {'policy': 'ppo', 'n_years': 11, 'profit_mean': 520.2, 'profit_std': 615.4, 'season_mm_mean': 0.0, 'yield_mean': 12.49}
+
+=== HELD-OUT COMPARISON ( default ) ===
+       policy  n_years  profit_mean  profit_std  season_mm_mean  yield_mean
+      rainfed       11        520.2       615.4             0.0       12.49
+optimized_smt       11        726.3        88.2            56.8       13.95
+          ppo       11        520.2       615.4             0.0       12.49
+
+PPO - optimizedSMT profit gap: -206.1 $/ha
+written to results/default.json

@@ -1,0 +1,13 @@
+scenario=default_dense  train=15y  eval=8y reward=dense
+rainfed done: {'policy': 'rainfed', 'n_years': 8, 'profit_mean': 866.3, 'profit_std': 324.8, 'season_mm_mean': 0.0, 'yield_mean': 10.03}
+optimized SMT=[44.1 56.7 37.  18.9] (train profit 1512): {'policy': 'optimized_smt', 'n_years': 8, 'profit_mean': 1589.5, 'profit_std': 64.6, 'season_mm_mean': 140.6, 'yield_mean': 13.37}
+PPO done: {'policy': 'ppo', 'n_years': 8, 'profit_mean': 1500.9, 'profit_std': 84.5, 'season_mm_mean': 90.6, 'yield_mean': 12.84}
+
+=== HELD-OUT COMPARISON ( default _dense ) ===
+       policy  n_years  profit_mean  profit_std  season_mm_mean  yield_mean
+      rainfed        8        866.3       324.8             0.0       10.03
+optimized_smt        8       1589.5        64.6           140.6       13.37
+          ppo        8       1500.9        84.5            90.6       12.84
+
+PPO - optimizedSMT profit gap: -88.6 $/ha
+written to results/default_dense.json
